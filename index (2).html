@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sarib Randhawa</title>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+      /* 🎨 THEME COLORS */
+:root {
+  --theme-color: #4a6cff;
+  --theme-dark: #2c3d9e;
+}
+
+/* 🌍 GLOBAL RESET */
+body {
+  margin: 0;
+  padding: 0;
+  background: #f6f7fb;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* 📦 UNIVERSAL CONTAINER */
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* 📝 HEADINGS */
+h1 {
+  font-size: 40px;
+  color: darkblue;
+}
+
+h2 {
+  color: var(--theme-dark);
+  font-size : 30px;
+}
+p {
+  font-size : 16px;
+}
+/* 🔘 BUTTON */
+.mybtn {
+  background: var(--theme-color);
+  color: #fff;
+  padding: 10px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: .3s;
+}
+.mybtn:hover {
+  background: var(--theme-dark);
+  transform: scale(1.05);
+}
+
+/* 👤 PROFILE CARD */
+.profile-card {
+  width: 350px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  margin: 30px auto;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.profile-pic {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid var(--theme-color);
+}
+.profile-image {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid var(--theme-color);
+}
+.about-text {
+  margin: 10px 0 20px;
+  line-height: 1.4;
+  font-size: 18px;
+}
+
+/* ✉️ CONTACT BOX */
+.contact-box {
+  width: 600px;
+  background: #fff;
+  padding: 50px;
+  border-radius: 20px;
+  margin: 60px auto;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.contact-box input,
+.contact-box textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+.contact-box button {
+  font-size : 20px;
+  background: var(--theme-color);
+  color: #fff;
+  padding: 10px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: .3s;
+}
+.contact-box button:hover {
+  background: var(--theme-dark);
+  transform: scale(1.05);
+
+}
+
+
+.contact-box textarea {
+  height: 200px;
+  resize: none;
+}
+
+/* 🔝 NAVBAR */
+.navbar {
+  background: var(--theme-color);
+  padding: 12px;
+  text-align: center;
+  border-radius: 0 0 10px 10px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: bold;
+  font-size: 30px;
+}
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+/* 🔚 FOOTER */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #111;
+  color: #fff;
+  margin-top: 40px;
+  border-radius: 8px;
+}
+
+/* 📱 MOBILE RESPONSIVE */
+@media(max-width: 600px) {
+  h1 {
+    font-size: 28px;
+  }
+
+  .profile-card {
+    width: 90%;
+  }
+
+  .contact-box {
+    width: 90%;
+  }
+
+  .navbar a {
+    margin: 0 8px;
+    font-size: 16px;
+  }
+}
+  .social-links i {
+
+    padding:12px;
+     width: 50px;
+     height: 50px;
+     border-radius: 50%;
+     object-fit: cover;
+     border: 4px solid var(--theme-color);
+.fade-in {
+    animation: fadeIn 1.2s ease-in-out forwards;
+    opacity: 0;
+}
+
+  }
+    </style>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header>
+
+    <nav class="navbar">
+    <a href="index_600.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+</nav>
+</header>
+
+
+<!-- ================= HERO SECTION ================= -->
+<section id="home" class="hero">
+    <h1>Hi, I'm Sarib</h1>
+    <p>Video Editor • Photo Editor • Graphic Designer</p>
+</section>
+
+
+<!-- ================= PROFILE + ABOUT ================= -->
+<div class="container">
+    <img src="https://p16-sign-sg.tiktokcdn.com/tos-alisg-avt-0068/9670ae944fe25ff7414738ae1f517e61~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=14579&refresh_token=e7fc0925&x-expires=1764262800&x-signature=YDBUKtrAV%2FLbldfF1RDaV7iOr9k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my" class="profile-image" alt="Profile">
+</div>
+
+<h1 class="fade-in">Sarib Randhawa Jutt</h1>
+
+<h2>About Me</h2>
+<p>
+My name is Sarib, and I am a dedicated video and photo editor with a strong focus on visual storytelling and creative design.
+I specialize in transforming raw media into polished, professional, and visually appealing content, tailored to each client’s vision.
+My work includes cinematic edits, promotional videos, thumbnails, social media content, intros, outros, and high-quality photo retouching.
+I value creativity, precision, and client satisfaction.
+</p>
+
+
+<!-- ================= PROFILE CARD ================= -->
+<div class="profile-card">
+    <img src="data:image/jpeg;base64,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" class="profile-pic zoom" alt="profile">
+    <h2>Sarib</h2>
+    <p>Video Editor | Photo Editor | Graphic Designer</p>
+
+    <p class="about-text">
+        I create clean, modern designs and edit professional videos and photos.
+        Passionate about creativity and innovation in digital media.
+    </p>
+
+    <a href="#contact" class="mybtn">Contact Me</a>
+</div>
+
+
+<!-- ================= SOCIAL LINKS ================= -->
+<div class="social-links">
+    <a href="https://www.facebook.com/share/1KEDRnDes7/" target="_blank">
+        <i class="fa-brands fa-facebook"></i>
+    </a>
+
+    <a href="https://www.tiktok.com/@stars_nns?_r=1&_t=ZN-91I1tfCIVXv" target="_blank">
+        <i class="fa-brands fa-tiktok"></i>
+    </a>
+
+    <a href="https://youtube.com/@starsschool-i555?si=Agk_oAKEp_d9StPc" target="_blank">
+        <i class="fa-brands fa-youtube"></i>
+    </a>
+</div>
+
+
+
+<!-- ================= CONTACT SECTION ================= -->
+<section id="contact" class="contact-box">
+    <h2>Contact Me</h2>
+
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+    </form>
+</section>
+
+
+
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    <p>©2025 Sarib | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
+
+
